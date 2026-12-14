@@ -1,0 +1,6 @@
+bowditch_sim
+bowditch_sim.exe
+data/
+dist/
+*.zip
+*.tar.gz
